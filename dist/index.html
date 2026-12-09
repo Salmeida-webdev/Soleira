@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#173a37" />
+    <meta name="description" content="Soleira — check-in móvel para eventos, mesmo sem conexão." />
+    <title>Soleira · Check-in de eventos</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./images/brand/icon-192.png" />
+    <link rel="apple-touch-icon" href="./images/brand/icon-192.png" />
+    <link rel="stylesheet" href="./styles-v4.css?v=13" />
+  </head>
+  <body>
+    <div id="landing-view" class="landing-shell">
+      <header class="landing-nav">
+        <a class="landing-brand" href="#topo" aria-label="Soleira, início">
+          <img src="./images/brand/soleira-logo.png" alt="Soleira" />
+        </a>
+        <nav class="landing-links" aria-label="Navegação da página">
+          <a href="#fluxo">Como funciona</a>
+          <a href="#recursos">Recursos</a>
+          <a href="#offline">Modo offline</a>
+        </nav>
+        <button id="landing-demo-button" class="landing-nav-cta" type="button"><img class="soleira-icon" src="./images/icons-raster/organization.png" alt="" aria-hidden="true" /> Acessar o sistema</button>
+      </header>
+
+      <main>
+        <section id="topo" class="landing-hero">
+          <div class="landing-hero-copy">
+            <span class="landing-kicker"><i></i> SOLEIRA / OPERAÇÃO DE EVENTOS</span>
+            <h1>A entrada também<br /><em>faz o evento.</em></h1>
+            <p>Credenciais, equipe e validação em um fluxo pensado para receber bem — mesmo quando a internet falha.</p>
+            <div class="landing-actions">
+              <button id="landing-start-button" class="landing-primary" type="button"><img class="soleira-icon" src="./images/icons-raster/dashboard.png" alt="" aria-hidden="true" /> Explorar a operação</button>
+              <a class="landing-secondary" href="#fluxo"><img class="soleira-icon" src="./images/icons-raster/ticket.png" alt="" aria-hidden="true" /> Conheça o fluxo</a>
+            </div>
+            <div class="landing-proofline"><span class="proof-mark" aria-hidden="true"><img class="soleira-icon" src="./images/icons-raster/on-dark/checkin.png" alt="" /></span><span><strong>Uma operação mais leve</strong><small>Da primeira leitura à última entrada.</small></span></div>
+          </div>
+
+          <div class="landing-hero-art" aria-label="Prévia ilustrativa de uma validação de ingresso">
+            <div class="hero-photo-frame">
+              <img class="hero-event-photo" src="./images/events/festival.webp" alt="Público reunido diante do palco de um festival à beira-mar" />
+              <div class="hero-photo-shade"></div>
+              <span class="hero-vertical-label">SOLEIRA&nbsp; / &nbsp;ACESSO</span>
+              <article class="hero-credential">
+                <div class="hero-credential-top"><img src="./images/icons-raster/credential.png" alt="" aria-hidden="true" /><span>CREDENCIAL DIGITAL<br /><strong>ENTRADA LIBERADA</strong></span></div>
+                <div class="hero-credential-code"><span>SOL-MAR-004</span><span class="credential-bars" aria-hidden="true"></span></div>
+              </article>
+              <div class="hero-photo-caption"><strong>Receber bem também é operação.</strong><span>EVENTO · EQUIPE · ENTRADA</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="landing-proof" aria-label="Pilares da operação Soleira">
+          <div><img class="soleira-icon" src="./images/icons-raster/credential.png" alt="" aria-hidden="true" /><span><strong>Credencial individual</strong><small>Dados e status em uma consulta.</small></span></div><i></i>
+          <div><img class="soleira-icon" src="./images/icons-raster/team.png" alt="" aria-hidden="true" /><span><strong>Equipe alinhada</strong><small>Responsável e horário registrados.</small></span></div><i></i>
+          <div><img class="soleira-icon" src="./images/icons-raster/offline.png" alt="" aria-hidden="true" /><span><strong>Continuidade offline</strong><small>O registro fica salvo no aparelho.</small></span></div>
+        </section>
+
+        <section id="fluxo" class="landing-section landing-how">
+          <div class="landing-section-heading"><div><span class="landing-kicker landing-kicker-dark"><i></i> O FLUXO SOLEIRA</span><h2>Do ingresso à validação,<br /><em>sem perder o ritmo.</em></h2></div><p>Sem planilha aberta no portão. Cada pessoa da equipe encontra o ingresso, vê o status e registra a validação com poucos toques.</p></div>
+          <div class="how-grid">
+            <article class="how-card how-lilac"><span class="how-number">01</span><div class="how-icon"><img class="soleira-icon" src="./images/icons-raster/search.png" alt="" aria-hidden="true" /></div><h3>Encontre</h3><p>Busque pelo código ou localize o participante pelo nome.</p><span class="how-foot">BUSCA RÁPIDA</span></article>
+            <article class="how-card how-orange"><span class="how-number">02</span><div class="how-icon"><img class="soleira-icon" src="./images/icons-raster/credential.png" alt="" aria-hidden="true" /></div><h3>Confira</h3><p>Veja se o ingresso está liberado, cancelado ou já utilizado.</p><span class="how-foot">STATUS CLARO</span></article>
+            <article class="how-card how-yellow"><span class="how-number">03</span><div class="how-icon"><img class="soleira-icon" src="./images/icons-raster/checkin.png" alt="" aria-hidden="true" /></div><h3>Valide</h3><p>Confirme uma vez. A entrada duplicada é bloqueada com o motivo.</p><span class="how-foot">HISTÓRICO INSTANTÂNEO</span></article>
+          </div>
+        </section>
+
+        <section id="recursos" class="landing-section landing-features">
+          <div class="feature-heading"><span class="landing-kicker landing-kicker-dark"><i></i> A OPERAÇÃO NA PALMA DA MÃO</span><h2>O essencial do portão,<br /><em>bem resolvido.</em></h2><p>Equipe e organização trabalham no mesmo ritmo, do primeiro acesso ao fechamento do evento.</p></div>
+          <div class="feature-grid">
+            <article class="feature-card feature-card-violet"><span class="feature-symbol"><img class="soleira-icon" src="./images/icons-raster/credential.png" alt="" aria-hidden="true" /></span><div><span class="feature-index">ACESSO</span><h3>Uma credencial por pessoa</h3><p>Código alfanumérico individual, tipo de ingresso e status sempre visíveis.</p></div></article>
+            <article class="feature-card feature-card-coral"><span class="feature-symbol"><img class="soleira-icon" src="./images/icons-raster/history.png" alt="" aria-hidden="true" /></span><div><span class="feature-index">CONTROLE</span><h3>Dupla entrada? Barrada.</h3><p>O histórico mostra horário e responsável pela validação.</p></div></article>
+            <article class="feature-card feature-card-mint"><span class="feature-symbol"><img class="soleira-icon" src="./images/icons-raster/dashboard.png" alt="" aria-hidden="true" /></span><div><span class="feature-index">ORGANIZAÇÃO</span><h3>Visão da operação</h3><p>Inscritos, capacidade e entradas confirmadas em cartões visuais.</p></div></article>
+            <article class="feature-card feature-card-yellow"><span class="feature-symbol"><img class="soleira-icon" src="./images/icons-raster/camera.png" alt="" aria-hidden="true" /></span><div><span class="feature-index">ENTRADA</span><h3>Câmera ou código</h3><p>Leia pelo celular quando disponível; digite o código se preferir.</p></div></article>
+          </div>
+        </section>
+
+        <section id="offline" class="landing-offline">
+          <div class="offline-copy"><span class="landing-kicker"><i></i> CONTINUIDADE DA OPERAÇÃO</span><h2>O sinal caiu.<br /><em>A fila não.</em></h2><p>O check-in fica guardado no aparelho e entra numa fila local. Quando a conexão volta, os registros são sincronizados.</p><button id="landing-offline-button" class="landing-bright-button" type="button"><img class="soleira-icon" src="./images/icons-raster/team.png" alt="" aria-hidden="true" /> Acessar como equipe de entrada</button><small>Registros preservados localmente · sincronização ao reconectar</small></div>
+          <div class="offline-visual" aria-label="Ilustração da fila local e sincronização">
+            <div class="offline-phone"><div class="phone-top"><span>SOLEIRA</span><span class="phone-signal"><i></i> SEM SINAL</span></div><div class="phone-title">Fila de entrada</div><div class="phone-queue-count"><strong>03</strong><span>aguardando<br />sincronização</span></div><div class="phone-queue-line"><img class="soleira-icon" src="./images/icons-raster/checkin.png" alt="" aria-hidden="true" /><span><b>SOL-MAR-004</b><small>Entrada salva agora</small></span><em>LOCAL</em></div><div class="phone-queue-line"><img class="soleira-icon" src="./images/icons-raster/checkin.png" alt="" aria-hidden="true" /><span><b>SOL-NEX-003</b><small>Entrada salva agora</small></span><em>LOCAL</em></div><div class="phone-sync"><img class="soleira-icon" src="./images/icons-raster/sync.png" alt="" aria-hidden="true" /> Enviar quando conectar</div></div>
+            <div class="offline-stamp"><b>OPERAÇÃO</b><span>LOCAL</span></div>
+          </div>
+        </section>
+
+        <section class="landing-cta">
+          <div><span class="landing-kicker landing-kicker-dark"><i></i> CONHEÇA A SOLEIRA</span><h2>Portas abertas.<br /><em>Experiência inteira.</em></h2><p>Percorra as áreas da plataforma como organização ou equipe de entrada.</p></div><button id="landing-final-button" class="landing-final-cta" type="button"><img class="soleira-icon" src="./images/icons-raster/dashboard.png" alt="" aria-hidden="true" /> Conhecer a operação</button>
+        </section>
+      </main>
+
+      <footer class="landing-footer"><span class="footer-note">Nota: ambiente demonstrativo, com dados fictícios e sem validade operacional.</span><span>Desenvolvido por LMX Soluções Digitais/Segundo Almeida</span></footer>
+    </div>
+
+    <div id="login-view" class="login-screen" hidden>
+      <div class="login-brand">
+        <img src="./images/brand/soleira-logo.png" alt="Soleira" />
+        <span>CHECK-IN DE EVENTOS</span>
+        <button id="landing-back-button" class="login-back" type="button">Início</button>
+      </div>
+      <div class="login-copy">
+        <p class="eyebrow">PORTAS ABERTAS, OPERAÇÃO TRANQUILA</p>
+        <h1>Uma entrada fluida<br /><em>começa aqui.</em></h1>
+        <p>Consulte credenciais, receba pessoas e acompanhe a operação — com ou sem internet.</p>
+      </div>
+      <section class="login-panel" aria-labelledby="login-title">
+        <div class="panel-kicker"><span class="live-dot"></span> ESCOLHA UM PERFIL DE ACESSO</div>
+        <h2 id="login-title">Acesse a operação</h2>
+        <p>Escolha como deseja percorrer a operação.</p>
+        <div class="role-options">
+          <button class="role-card selected" data-role="organizer" type="button">
+            <span class="role-icon role-icon-organizer"><img class="soleira-icon" src="./images/icons-raster/organization.png" alt="" aria-hidden="true" /></span>
+            <span><strong>Organização</strong><small>Eventos, inscritos e histórico</small></span>
+            <span class="role-check"><img class="soleira-icon" src="./images/icons-raster/success.png" alt="" aria-hidden="true" /></span>
+          </button>
+          <button class="role-card" data-role="staff" type="button">
+            <span class="role-icon role-icon-staff"><img class="soleira-icon" src="./images/icons-raster/checkin.png" alt="" aria-hidden="true" /></span>
+            <span><strong>Equipe de entrada</strong><small>Leitura e validação de ingressos</small></span>
+            <span class="role-check"><img class="soleira-icon" src="./images/icons-raster/success.png" alt="" aria-hidden="true" /></span>
+          </button>
+        </div>
+        <label class="field-label" for="demo-user">Seu nome na operação</label>
+        <div class="input-with-icon"><span aria-hidden="true"><img class="soleira-icon" src="./images/icons-raster/participant.png" alt="" /></span><input id="demo-user" maxlength="50" value="Marina Costa" autocomplete="name" /></div>
+        <button id="login-button" class="button button-primary button-full" type="button"><img class="soleira-icon" src="./images/icons-raster/checkin.png" alt="" aria-hidden="true" /> Entrar na operação</button>
+      </section>
+      <footer class="login-footer"><span class="footer-note">Nota: ambiente demonstrativo, com dados fictícios e sem validade operacional.</span><span>Desenvolvido por LMX Soluções Digitais/Segundo Almeida</span></footer>
+    </div>
+
+    <div id="app-view" class="app-shell" hidden>
+      <aside class="sidebar">
+        <div class="sidebar-brand"><img class="sidebar-brand-logo" src="./images/brand/soleira-logo.png" alt="Soleira" /><span>OPERAÇÃO DE EVENTOS</span></div>
+        <div class="workspace-label">ESPAÇO DE TRABALHO</div>
+        <nav class="side-nav" aria-label="Navegação principal">
+          <button class="nav-item active" data-page="dashboard"><span class="nav-icon" data-icon="dashboard"></span><span>Painel</span></button>
+          <button class="nav-item" data-page="checkin"><span class="nav-icon" data-icon="scan"></span><span>Check-in</span><span class="nav-badge">AO VIVO</span></button>
+          <button class="nav-item organizer-only" data-page="participants"><span class="nav-icon" data-icon="people"></span><span>Participantes</span></button>
+          <button class="nav-item" data-page="history"><span class="nav-icon" data-icon="history"></span><span>Histórico</span></button>
+          <button class="nav-item" data-page="queue"><span class="nav-icon" data-icon="sync"></span><span>Fila offline</span><span id="queue-nav-count" class="count-badge" hidden>0</span></button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="offline-card"><span class="offline-card-icon"><img class="soleira-icon" src="./images/icons-raster/on-dark/offline.png" alt="" aria-hidden="true" /></span><div><strong>Pronta para operar</strong><small>Seus registros ficam salvos neste aparelho.</small></div></div>
+          <button id="install-button" class="install-button" type="button" hidden><img class="soleira-icon" src="./images/icons-raster/on-dark/download.png" alt="" aria-hidden="true" /> Instalar no dispositivo</button>
+          <div class="sidebar-user">
+            <div id="user-avatar" class="avatar">MC</div>
+            <div class="user-name"><strong id="sidebar-user-name">Marina Costa</strong><small id="sidebar-user-role">Organização</small></div>
+            <button id="change-role" class="change-role" title="Trocar perfil" aria-label="Trocar perfil"><img class="soleira-icon" src="./images/icons-raster/on-dark/more.png" alt="" aria-hidden="true" /></button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="mobile-brand"><span class="mobile-brand-mark"><img src="./images/brand/icon-192.png" alt="" aria-hidden="true" /></span><strong>Soleira</strong></div>
+          <div class="breadcrumb"><span>OPERAÇÃO</span><b>/</b><strong id="page-title">Visão geral</strong></div>
+          <div class="topbar-actions">
+            <div id="connection-status" class="connection-pill"><span class="connection-dot"></span><span>Conectado</span></div>
+            <button id="simulate-offline" class="offline-toggle" type="button"><img class="soleira-icon" src="./images/icons-raster/offline.png" alt="" aria-hidden="true" /><span>Simular offline</span></button>
+            <button id="top-user" class="top-user" type="button" aria-label="Alterar perfil"><span id="top-avatar" class="avatar">MC</span><span id="top-name">Marina</span><img class="soleira-icon" src="./images/icons-raster/more.png" alt="" aria-hidden="true" /></button>
+          </div>
+        </header>
+        <div id="page-content" class="page-content"></div>
+        <footer class="app-footer"><span class="footer-note">Nota: ambiente demonstrativo · dados fictícios · sincronização simulada.</span><span>Desenvolvido por LMX Soluções Digitais/Segundo Almeida</span></footer>
+      </main>
+      <nav class="mobile-nav" aria-label="Navegação móvel">
+        <button class="mobile-nav-item active" data-page="dashboard"><span data-icon="dashboard"></span><small>Painel</small></button>
+        <button class="mobile-nav-item" data-page="checkin"><span data-icon="scan"></span><small>Check-in</small></button>
+        <button class="mobile-nav-item organizer-only" data-page="participants"><span data-icon="people"></span><small>Pessoas</small></button>
+        <button class="mobile-nav-item" data-page="history"><span data-icon="history"></span><small>Histórico</small></button>
+        <button class="mobile-nav-item" data-page="queue"><span data-icon="sync"></span><small>Fila</small><i id="mobile-queue-count" hidden>0</i></button>
+      </nav>
+    </div>
+
+    <dialog id="participant-dialog" class="modal">
+      <form id="participant-form" method="dialog">
+        <div class="modal-heading"><div><p class="eyebrow">CADASTRO DE PARTICIPANTE</p><h2 id="participant-modal-title">Novo ingresso</h2></div><button class="modal-close" type="button" data-close-dialog aria-label="Fechar"><img class="soleira-icon" src="./images/icons-raster/close.png" alt="" aria-hidden="true" /></button></div>
+        <input type="hidden" id="participant-id" />
+        <div class="form-grid">
+          <label class="form-field form-field-wide">Nome completo<input id="participant-name" required maxlength="80" placeholder="Ex.: Ana Beatriz Souza" /></label>
+          <label class="form-field">E-mail<input id="participant-email" type="email" maxlength="100" placeholder="ana@email.com" /></label>
+          <label class="form-field">Evento<select id="participant-event" required></select></label>
+          <label class="form-field">Tipo de ingresso<select id="participant-ticket"><option>Pista</option><option>Meia-entrada</option><option>Área VIP</option><option>Passaporte</option><option>Convidado</option><option>Inscrição geral</option></select></label>
+          <label class="form-field">Status do ingresso<select id="participant-status"><option value="valid">Liberado</option><option value="cancelled">Cancelado</option></select></label>
+        </div>
+        <div class="modal-actions"><button type="button" class="button button-quiet" data-close-dialog>Cancelar</button><button type="submit" class="button button-primary"><img class="soleira-icon" src="./images/icons-raster/success.png" alt="" aria-hidden="true" /> Salvar participante</button></div>
+        <p id="participant-modal-hint" class="modal-hint"></p>
+      </form>
+    </dialog>
+    <dialog id="credential-dialog" class="modal credential-modal">
+      <div id="credential-content"></div>
+    </dialog>
+    <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+    <script src="./data.js?v=13"></script>
+    <script src="./app.js?v=13"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "Soleira · Check-in de eventos",
+  "short_name": "Soleira",
+  "description": "Check-in móvel para equipes de eventos, com operação offline.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#173a37",
+  "orientation": "portrait-primary",
+  "icons": [
+    {"src": "./images/brand/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./images/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

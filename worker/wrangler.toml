@@ -1,0 +1,9 @@
+name = "soleira-api"
+main = "index.js"
+compatibility_date = "2026-12-09"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "soleira-demo"
+database_id = "48e6edb3-c571-4ec5-9e4d-27020cda31d2"
