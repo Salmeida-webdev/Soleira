@@ -2,7 +2,7 @@
 
 Aplicação web instalável para consultar credenciais, validar entradas, acompanhar participantes e manter uma fila local quando a conexão falha.
 
-- **Aplicação:** https://soleira.netlify.app
+- **Aplicação:** https://soleira-l15i.netlify.app
 - **API:** `https://soleira-api.adentra-demo.workers.dev`
 - **Banco:** Cloudflare D1 `soleira-demo`, vinculado ao Worker `soleira-api`
 
