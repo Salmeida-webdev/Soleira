@@ -28,7 +28,7 @@ A tela de entrada oferece perfis demonstrativos de Organização e Equipe de ent
 
 - `netlify.toml` publica `dist` sem etapa de build.
 - `dist/_headers` define a política de segurança e os cabeçalhos de cache. A diretiva `script-src 'self'` permite os scripts locais e bloqueia o selo injetado do Netlify, que usa script inline.
-- `worker/wrangler.toml` define o Worker e a ligação ao banco D1. Para atualizações futuras, publique o Worker e o site em etapas separadas, verificando a origem `https://soleira.netlify.app` na lista CORS.
+- `worker/wrangler.toml` define o Worker e a ligação ao banco D1. Para atualizações futuras, publique o Worker e o site em etapas separadas, verificando a origem `https://soleira-l15i.netlify.app` na lista CORS.
 
 ## Identidade visual
 

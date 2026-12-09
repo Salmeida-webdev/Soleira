@@ -1,4 +1,4 @@
-const CACHE_NAME = "soleira-shell-v13";
+const CACHE_NAME = "soleira-shell-v14";
 const ICON_NAMES = [
   "add", "camera", "cameraSwitch", "checkin", "clock", "close", "conflict", "copy", "credential", "dashboard", "download", "edit", "error", "event", "expand", "export", "filter", "history", "info", "more", "offline", "organization", "participant", "people", "print", "refresh", "scan", "search", "success", "sync", "team", "ticket", "venue", "warning"
 ];
@@ -9,9 +9,9 @@ const ICON_ASSETS = [
 const CORE_ASSETS = [
   "./",
   "./index.html",
-  "./styles-v4.css?v=13",
-  "./data.js?v=13",
-  "./app.js?v=13",
+  "./styles-v4.css?v=14",
+  "./data.js?v=14",
+  "./app.js?v=14",
   "./manifest.webmanifest",
   "./images/brand/soleira-logo.png",
   "./images/brand/icon-192.png",

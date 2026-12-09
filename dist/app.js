@@ -317,7 +317,8 @@
     const savedPerson = getParticipant(entry.participantId);
     const person = savedPerson || { name: entry.personName || "Participante", eventId: entry.eventId };
     const event = getEvent(entry.eventId);
-    return '<button class="activity-item" type="button"' + (savedPerson ? ' data-action="credential" data-id="' + esc(savedPerson.id) + '"' : ' data-page="history"') + '><span class="activity-symbol">' + icon(entry.source === "offline" ? "offline" : "success") + '</span><span class="activity-copy"><strong>' + esc(person.name) + '</strong><small>' + esc(event ? event.name : "Evento") + ' · ' + esc(entry.userName || "Equipe") + '</small></span><time class="activity-time">' + esc(localTime(entry.checkedInAt)) + '</time></button>';
+    const offlineClass = entry.source === "offline" ? " activity-symbol-offline" : "";
+    return '<button class="activity-item" type="button"' + (savedPerson ? ' data-action="credential" data-id="' + esc(savedPerson.id) + '"' : ' data-page="history"') + '><span class="activity-symbol' + offlineClass + '">' + icon(entry.source === "offline" ? "offline" : "success") + '</span><span class="activity-copy"><strong>' + esc(person.name) + '</strong><small>' + esc(event ? event.name : "Evento") + ' · ' + esc(entry.userName || "Equipe") + '</small></span><time class="activity-time">' + esc(localTime(entry.checkedInAt)) + '</time></button>';
   }
 
   function renderCheckin() {

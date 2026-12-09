@@ -871,6 +871,7 @@ body { background: var(--paper); }
 .credential-code-box { background: #f2edf6; }
 .credential-note { border-color: var(--orchid); background: #f2edf6; }
 
+
 .landing-shell,.landing-nav,.landing-how { background: var(--paper); }
 .landing-brand img,.login-brand img,.sidebar-brand img { background: transparent; box-shadow: none; }
 .landing-brand { color: var(--tile-deep); }
@@ -1819,4 +1820,37 @@ body { background: var(--paper); }
 .summary-stat-icon .soleira-icon { width: 100%; height: 100%; }
 @media (max-width: 420px) {
   .activity-item { grid-template-columns: 54px minmax(0,1fr); }
+}
+
+/* Atividade: o PNG ocupa o espaço do símbolo, sem moldura vazia ao redor. */
+.activity-list { gap: 9px; padding: 0 14px 14px; }
+.activity-item {
+  grid-template-columns: 54px minmax(0,1fr) auto;
+  align-items: center;
+  gap: 10px;
+  min-height: 68px;
+  padding: 7px 10px 7px 6px;
+  border: 1px solid #d9cce8;
+  border-left: 4px solid var(--orchid-ink);
+  border-radius: 5px 12px 5px 5px;
+  background: #eee8f3;
+}
+.activity-item:nth-child(even) { border-color: #d2ded7; border-left-color: var(--tile); background: #e9efeb; }
+.activity-item:hover,.activity-item:focus-visible { border-color: #b89fd7; background: #e5dcef; }
+.activity-item:nth-child(even):hover,.activity-item:nth-child(even):focus-visible { border-color: #91aa9d; background: #dce8e0; }
+.activity-symbol { display: grid; place-items: center; width: 54px; height: 54px; overflow: hidden; border: 0; border-radius: 0; background: transparent; }
+.activity-symbol:not(.activity-symbol-offline) .soleira-icon { width: 66px; height: 66px; max-width: none; }
+.activity-symbol-offline .soleira-icon { width: 54px; height: 54px; }
+.activity-copy strong { color: var(--tile-deep); font-size: 13px; }
+.activity-copy small { color: #4f5f58; font-size: 11px; }
+.activity-time { color: var(--tile-deep); font-size: 10px; }
+@media (max-width: 420px) {
+  .activity-list { gap: 7px; padding: 0 10px 11px; }
+  .activity-item { grid-template-columns: 44px minmax(0,1fr); gap: 7px; min-height: 58px; padding: 6px 8px; }
+  .activity-symbol { width: 44px; height: 44px; }
+  .activity-symbol:not(.activity-symbol-offline) .soleira-icon { width: 54px; height: 54px; }
+  .activity-symbol-offline .soleira-icon { width: 44px; height: 44px; }
+  .activity-copy strong { font-size: 12px; }
+  .activity-copy small { font-size: 10px; }
+  .activity-time { font-size: 9px; }
 }
