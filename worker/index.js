@@ -211,7 +211,30 @@ export default {
       return new Response(null, { status: 204, headers: headers(origin) });
     }
     if (!["GET", "POST"].includes(request.method)) return json({ message: "Método não permitido." }, 405, origin);
-    if (url.pathname === "/api/health" && request.method === "GET") return json({ ok: true, database: "Cloudflare D1", project: "Soleira", demo: true }, 200, origin);
+    if (url.pathname === "/api/health" && request.method === "GET") {
+      try {
+        await ensureDatabase(env.DB);
+        const [events, participants, checkins] = await Promise.all([
+          env.DB.prepare("SELECT COUNT(*) AS count FROM events").first(),
+          env.DB.prepare("SELECT COUNT(*) AS count FROM participants").first(),
+          env.DB.prepare("SELECT COUNT(*) AS count FROM checkins").first()
+        ]);
+        return json({
+          ok: true,
+          database: "Cloudflare D1",
+          project: "Soleira",
+          demo: true,
+          records: {
+            events: Number(events && events.count || 0),
+            participants: Number(participants && participants.count || 0),
+            checkins: Number(checkins && checkins.count || 0)
+          }
+        }, 200, origin);
+      } catch (error) {
+        console.error("Soleira D1 health check failed", error);
+        return json({ ok: false, database: "Cloudflare D1", project: "Soleira", message: "A base da demonstração está indisponível." }, 503, origin);
+      }
+    }
     if (!url.pathname.startsWith("/api/")) return json({ message: "Rota não encontrada." }, 404, origin);
     if (!allowedOrigin(origin)) return json({ message: "Origem não autorizada para esta demonstração." }, 403, origin);
     try {
@@ -221,7 +244,8 @@ export default {
       if (url.pathname === "/api/participants" && request.method === "POST") return handleParticipant(request, env.DB, origin);
       return json({ message: "Rota não encontrada." }, 404, origin);
     } catch (error) {
-      return json({ message: "Não foi possível acessar a base demonstrativa.", detail: String(error && error.message || error).slice(0, 300) }, 500, origin);
+      console.error("Soleira API request failed", error);
+      return json({ message: "Não foi possível acessar a base demonstrativa." }, 500, origin);
     }
   }
 };
